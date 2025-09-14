@@ -1,0 +1,62 @@
+.weatherBlock {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+.weatherNowBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 850px;
+    height: 200px;
+    padding-top: 22px;
+    padding-left: 40px;
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+.city {
+    font-weight: 700;
+    font-size: 30px;
+    color: #000;
+    text-transform: capitalize;
+}
+
+.tempIconBlock {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.temp {
+    font-size: 30px;
+}
+
+.weatherInfo {
+    display: flex;
+    gap: 30px;
+}
+
+.weatherBlockSpan {
+    font-size: 14px;
+}
+
+.iconBlock {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+}
+
+.sunTimeBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

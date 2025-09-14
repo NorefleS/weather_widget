@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    box-sizing: border-box;
+}
+
+.app {
+    background-image: url("./images/fon1.jpg");
+    height: 740px;
+}
+
+.inputBtnsBlock {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.error {
+    position: absolute;
+    top: 60px;
+    left: 350px;
+    color: rgb(219, 10, 10);
+}

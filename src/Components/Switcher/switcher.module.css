@@ -1,0 +1,25 @@
+.switcher {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.checkBox {
+    appearance: none;
+    width: 70px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+.switcherBtn {
+    width: 130px;
+    height: 30px;
+    font-family: "Inter", sans-serif;
+    background-color: #FFFFFF;
+    border-radius: 25px;
+    border: 1px solid #DDDDDD;
+}
